@@ -18,7 +18,25 @@
 - 🧠 Writing clean, maintainable, and scalable code  
 - 🚀 Currently learning Next.js & backend fundamentals  
 - 💼 Available for freelance & remote opportunities  
-
+```dart
+class YazanKass {
+  String role = "FrontEnd Developer ";
+  String language = "Arabic";
+  String brand = "Learn Simply ";
+  List<String> skills = [
+  "React & Next.js Development",
+  "TypeScript & JavaScript (ES6+)",
+  "State Management (Redux, Context API)",
+  "Responsive Web Design (Tailwind CSS, Material UI)",
+  "REST APIs Integration",
+  "Frontend Performance Optimization",
+  "Git & GitHub Workflow",
+  "UI/UX Implementation",
+  "Problem Solving & Debugging",
+  "Basic Backend Knowledge (Node.js)"
+  ];
+}
+```
 ---
 
 ### 🛠️ Tech Stack
@@ -38,6 +56,14 @@
 <p>
   <a href="https://www.linkedin.com/in/yazan-abu-al-kass/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white"/>
+  </a>
+
+  <a href="mailto:y.j.kass@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white"/>
+  </a>
+
+  <a href="https://instagram.com/yourusername">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white"/>
   </a>
 </p>
 
